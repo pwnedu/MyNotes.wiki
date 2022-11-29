@@ -1,1 +1,1 @@
-[Packages Hub by pwnedu main code repository](https://github.com/pwnedu/PackagesHub)
+[Packages Hub by pwnedu main code repository](https://github.com/pwnedu/PackageHub)
